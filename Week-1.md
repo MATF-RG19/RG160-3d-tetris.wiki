@@ -1,11 +1,12 @@
 #### What have been done:
-* 1
-* 2
-* 3
-
+* Makefile 
+* openGL and glut initializing
+* basic callback functions
+***
 #### Screenshot:
 
+***
 #### Plans for next sprint:
-* 1
-* 2
+* view
+* drawing tetrominos (tetris pieces)
 
